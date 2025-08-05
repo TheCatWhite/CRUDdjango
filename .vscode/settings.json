@@ -1,0 +1,9 @@
+{
+  "emmet.includeLanguages": {
+    "django-html": "html",
+    "jinja-html": "html"
+  },
+  "emmet.syntaxProfiles": {
+    "django-html": "html"
+  }
+}

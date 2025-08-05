@@ -1,0 +1,19 @@
+{% extends "employe/base.html" %}
+
+{% block content %}
+    <form action="" method="POST">
+        <div style="display: flex; flex-direction: column;" class="items-center">
+            <span class="font-bold text-lg">
+                Voulez-vous vraiment supprimer : <br><span style="color : green;">{{employe.nom}}</span> 
+            </span>
+            <br><br>
+            {% csrf_token %}
+            <div style="display: flex; gap: 17px;" >
+                <button type="submit" class="btn btn-outline btn-error">
+                    Confirmer
+                </button>
+                <a href="{% url 'liste_employes'%}"class="btn btn-outline btn-primary" >Annuler</a>
+            </div>
+        </div>
+    </form>
+{% endblock %}
